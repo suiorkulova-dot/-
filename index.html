@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luxury Hotel Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                LUX HOTEL By:Suiorkulova💘
+            </div>
+
+            <ul>
+                <li><a href="#">Главная</a></li>
+                <li><a href="#countries">Страны</a></li>
+                <li><a href="#hotels">Отели</a></li>
+                <li><a href="#booking">Бронирование</a></li>
+            </ul>
+
+        </nav>
+
+
+        <div class="hero">
+
+            <div class="overlay"></div>
+
+            <div class="hero-content">
+
+                <h1>Luxury Hotel Booking</h1>
+
+                <p>
+                    Самые роскошные 5★ отели мира
+                </p>
+
+                <button class="explore-btn">
+                    Смотреть Отели
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <section class="gallery" id="countries">
+
+        <h2>Популярные Страны</h2>
+
+        <div class="gallery-grid">
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1200&auto=format&fit=crop">
+                <h3>Дубай</h3>
+            </div>
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1200&auto=format&fit=crop">
+                <h3>Париж</h3>
+            </div>
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?q=80&w=1200&auto=format&fit=crop">
+                <h3>Токио</h3>
+            </div>
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2?q=80&w=1200&auto=format&fit=crop">
+                <h3>Нью-Йорк</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="hotels" id="hotels">
+
+        <h2>Лучшие Отели</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="card-content">
+
+                    <h3>Dubai Royal Hotel</h3>
+
+                    <p>★★★★★</p>
+
+                    <p>Luxury hotel with ocean view.</p>
+
+                    <button>Подробнее</button>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="card-content">
+
+                    <h3>Paris Palace</h3>
+
+                    <p>★★★★★</p>
+
+                    <p>Premium SPA and VIP service.</p>
+
+                    <button>Подробнее</button>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="card-content">
+
+                    <h3>Tokyo Sky Hotel</h3>
+
+                    <p>★★★★★</p>
+
+                    <p>Beautiful city skyline rooms.</p>
+
+                    <button>Подробнее</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="services">
+
+        <h2>Наши Услуги</h2>
+
+        <div class="service-boxes">
+
+            <div class="service">
+                <h3>SPA & Relax</h3>
+                <p>Премиальный отдых и массаж.</p>
+            </div>
+
+            <div class="service">
+                <h3>Pool</h3>
+                <p>Большие бассейны и джакузи.</p>
+            </div>
+
+            <div class="service">
+                <h3>Restaurant</h3>
+                <p>Лучшие блюда от шефов.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="booking" id="booking">
+
+        <h2>Онлайн Бронирование</h2>
+
+        <form id="bookingForm">
+
+            <input type="text" id="name" placeholder="Ваше имя" required>
+
+            <input type="email" id="email" placeholder="Email" required>
+
+            <select id="country">
+
+                <option>🇦🇪 Дубай</option>
+                <option>🇫🇷 Париж</option>
+                <option>🇯🇵 Токио</option>
+                <option>🇺🇸 Нью-Йорк</option>
+
+            </select>
+
+
+            <select id="room">
+
+                <option>Стандарт</option>
+                <option>Люкс</option>
+                <option>VIP</option>
+                <option>Президентский номер</option>
+
+            </select>
+
+            <input type="date" id="checkin" required>
+
+            <input type="date" id="checkout" required>
+
+            <button type="submit">
+                Забронировать
+            </button>
+
+        </form>
+
+
+        <div id="message"></div>
+
+
+
+        <div class="booking-history">
+
+            <h2>История Бронирований</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Имя</th>
+                        <th>Страна</th>
+                        <th>Номер</th>
+                        <th>Заезд</th>
+                        <th>Выезд</th>
+                        <th>Дата</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="bookingTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 Luxury Hotel Booking</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
